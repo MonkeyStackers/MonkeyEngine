@@ -59,6 +59,16 @@ You play as Bro, an ordinary university student racing to submit his final repor
 - ImGui editor: entity editor, prefab editor, tilemap editor, level manager, resource manager, performance viewer
 
 <p align="center">
+  <img src="docs/images/editor.png" width="100%" alt="Monkey Engine editor with the main menu's Play button selected"><br>
+  <em>Editing the main menu: entity hierarchy, live viewport, polygon collider editor and resource explorer</em>
+</p>
+
+<p align="center">
+  <img src="docs/images/tilemap-editor.png" width="100%" alt="Painting tiles in the tilemap editor"><br>
+  <em>Painting a new room in Level 1 with the tilemap editor</em>
+</p>
+
+<p align="center">
   <img src="docs/images/quadtree.png" width="543" alt="2,500 particles with the quad tree debug grid shown"><br>
   <em>2,500 colliding particles with the quad tree drawn on top</em>
 </p>
