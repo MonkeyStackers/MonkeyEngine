@@ -17,7 +17,7 @@ You play as Bro, an ordinary university student racing to submit his final repor
 </p>
 
 <p align="center">
-  <img src="docs/images/combat.gif" width="640" alt="Bro uppercutting, punching and smashing monkeys in the subway">
+  <img src="docs/images/combat.webp" width="640" alt="Bro uppercutting, punching and smashing monkeys in the subway">
 </p>
 
 ### Moves
@@ -26,24 +26,24 @@ Move with `A`/`D` and jump with `Space`.
 
 | `J` Combo | `K` Uppercut | `L` Smash | `Shift` Dash |
 | :---: | :---: | :---: | :---: |
-| ![Three-hit punch combo](docs/images/moves/combo.gif) | ![Uppercut](docs/images/moves/uppercut.gif) | ![Smash](docs/images/moves/smash.gif) | ![Dash](docs/images/moves/dash.gif) |
+| ![Three-hit punch combo](docs/images/moves/combo.webp) | ![Uppercut](docs/images/moves/uppercut.webp) | ![Smash](docs/images/moves/smash.webp) | ![Dash](docs/images/moves/dash.webp) |
 
 ### Meet the Cast
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/images/cast/bro.gif" width="128" alt="Bro running"><br><b>Bro</b></td>
-    <td align="center"><img src="docs/images/cast/catmonkey.gif" width="128" alt="CatMonkey at the controls"><br><b>CatMonkey</b></td>
-    <td align="center"><img src="docs/images/cast/old-man-jorkin.gif" width="128" alt="Old Man Jorkin playing music"><br><b>Old Man Jorkin</b></td>
+    <td align="center"><img src="docs/images/cast/bro.webp" width="128" alt="Bro running"><br><b>Bro</b></td>
+    <td align="center"><img src="docs/images/cast/catmonkey.webp" width="128" alt="CatMonkey at the controls"><br><b>CatMonkey</b></td>
+    <td align="center"><img src="docs/images/cast/old-man-jorkin.webp" width="128" alt="Old Man Jorkin playing music"><br><b>Old Man Jorkin</b></td>
   </tr>
 </table>
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/images/cast/lazy-monkey.gif" width="128" alt="Lazy Monkey walking"><br><b>Lazy Monkey</b></td>
-    <td align="center"><img src="docs/images/cast/spray-paint-monkey.gif" width="128" alt="Spray Paint Monkey walking"><br><b>Spray Paint Monkey</b></td>
-    <td align="center"><img src="docs/images/cast/crate-monkey.gif" width="128" alt="Crate Monkey carrying bananas"><br><b>Crate Monkey</b></td>
-    <td align="center"><img src="docs/images/cast/sling-monkey.gif" width="128" alt="Sling Monkey walking"><br><b>Sling Monkey</b></td>
+    <td align="center"><img src="docs/images/cast/lazy-monkey.webp" width="128" alt="Lazy Monkey walking"><br><b>Lazy Monkey</b></td>
+    <td align="center"><img src="docs/images/cast/spray-paint-monkey.webp" width="128" alt="Spray Paint Monkey walking"><br><b>Spray Paint Monkey</b></td>
+    <td align="center"><img src="docs/images/cast/crate-monkey.webp" width="128" alt="Crate Monkey carrying bananas"><br><b>Crate Monkey</b></td>
+    <td align="center"><img src="docs/images/cast/sling-monkey.webp" width="128" alt="Sling Monkey walking"><br><b>Sling Monkey</b></td>
   </tr>
 </table>
 
@@ -52,9 +52,9 @@ Move with `A`/`D` and jump with `Space`.
 Defeat monkeys to fill the meter, then pick a card to power up your moves.
 
 <p align="center">
-  <img src="docs/images/cards/basic.gif" width="214" alt="Epic card: basic attack damage +1">
-  <img src="docs/images/cards/uppercut.gif" width="214" alt="Rare card: uppercut damage +1">
-  <img src="docs/images/cards/smash.gif" width="214" alt="Rare card: smash damage +1">
+  <img src="docs/images/cards/basic.webp" width="214" alt="Epic card: basic attack damage +1">
+  <img src="docs/images/cards/uppercut.webp" width="214" alt="Rare card: uppercut damage +1">
+  <img src="docs/images/cards/smash.webp" width="214" alt="Rare card: smash damage +1">
 </p>
 
 ### Screenshots
@@ -65,7 +65,7 @@ Defeat monkeys to fill the meter, then pick a card to power up your moves.
 | ![CatMonkey controlling the train](docs/images/catmonkey-boss.jpg) | ![Fighting on the train above the city](docs/images/train-skyline.jpg) |
 
 <p align="center">
-  <img src="docs/images/train-arena.gif" width="640" alt="Fighting waves of monkeys in the train arena">
+  <img src="docs/images/train-arena.webp" width="640" alt="Fighting waves of monkeys in the train arena">
 </p>
 
 ### From Sketch to Sprite
