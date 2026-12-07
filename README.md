@@ -13,10 +13,6 @@ https://github.com/user-attachments/assets/e1647cb5-6a2a-466e-8c71-75f9a677c2d4
 You play as Bro, an ordinary university student racing to submit his final report and graduate. Then CatMonkey steals it. Chase the report through the subway, punch your way past the monkeys, and get your GPA back.
 
 <p align="center">
-  <img src="docs/images/story-strip.jpg" width="100%" alt="CatMonkey takes Bro's report. Bro: Where's my report! CatMonkey: Meow meow meow!!! :P">
-</p>
-
-<p align="center">
   <img src="docs/images/combat.webp" width="640" alt="Bro uppercutting, punching and smashing monkeys in the subway">
 </p>
 
