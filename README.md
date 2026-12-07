@@ -1,8 +1,54 @@
 # Monkey Engine
 
+<p align="center">
+  <img src="docs/images/title.jpg" width="100%" alt="Monkey Stole My GPA title screen">
+</p>
+
 A custom 2D C++ game engine and editor built by **Team Monkey Stackers** for the game **Monkey Stole My GPA**.
 
-## Features
+<!-- TRAILER: paste the video URL on its own line here -->
+
+## The Game
+
+You play as Bro, an ordinary university student racing to submit his final report and graduate. Then CatMonkey steals it. Chase the report through the subway, punch your way past the monkeys, and get your GPA back.
+
+<p align="center">
+  <img src="docs/images/combat.gif" width="640" alt="Bro uppercutting, punching and smashing monkeys in the subway">
+</p>
+
+**Controls:** `A`/`D` move, `Space` jump, `Shift` dash, `J` punch, `K` uppercut, `L` smash
+
+### Meet the Cast
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/images/cast/bro.gif" width="128" alt="Bro running"><br><b>Bro</b></td>
+    <td align="center"><img src="docs/images/cast/catmonkey.gif" width="128" alt="CatMonkey at the controls"><br><b>CatMonkey</b></td>
+    <td align="center"><img src="docs/images/cast/old-man-jorkin.gif" width="128" alt="Old Man Jorkin playing music"><br><b>Old Man Jorkin</b></td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/images/cast/lazy-monkey.gif" width="128" alt="Lazy Monkey walking"><br><b>Lazy Monkey</b></td>
+    <td align="center"><img src="docs/images/cast/spray-paint-monkey.gif" width="128" alt="Spray Paint Monkey walking"><br><b>Spray Paint Monkey</b></td>
+    <td align="center"><img src="docs/images/cast/crate-monkey.gif" width="128" alt="Crate Monkey carrying bananas"><br><b>Crate Monkey</b></td>
+    <td align="center"><img src="docs/images/cast/sling-monkey.gif" width="128" alt="Sling Monkey walking"><br><b>Sling Monkey</b></td>
+  </tr>
+</table>
+
+### Screenshots
+
+| | |
+| --- | --- |
+| ![Main menu](docs/images/main-menu.jpg) | ![Choosing an upgrade card](docs/images/upgrades.jpg) |
+| ![CatMonkey controlling the train](docs/images/catmonkey-boss.jpg) | ![Fighting on the train above the city](docs/images/train-skyline.jpg) |
+
+<p align="center">
+  <img src="docs/images/train-arena.gif" width="640" alt="Fighting waves of monkeys in the train arena">
+</p>
+
+## Engine Features
 
 - Entity Component System (ECS) with layers and component reflection
 - Batched OpenGL renderer with sprite sheet animation, custom shaders, and font rendering (FreeType)
@@ -12,6 +58,11 @@ A custom 2D C++ game engine and editor built by **Team Monkey Stackers** for the
 - JSON serialization for levels, prefabs, tilemaps, and settings (RapidJSON)
 - ImGui editor: entity editor, prefab editor, tilemap editor, level manager, resource manager, performance viewer
 
+<p align="center">
+  <img src="docs/images/quadtree.png" width="543" alt="2,500 particles with the quad tree debug grid shown"><br>
+  <em>2,500 colliding particles with the quad tree drawn on top</em>
+</p>
+
 ## Project Structure
 
 ```
@@ -20,7 +71,7 @@ Engine/
   GameLogic/   Game-specific states, components, and systems
   Assets/      Textures, sounds, fonts, shaders, levels, prefabs, settings
 Dependencies/  Third-party libraries (GLFW, GLEW, GLM, ImGui, FMOD, FreeType, Lua, ...)
-benchmarks/    ECS traversal benchmark (see benchmarks/README.md)
+docs/images/   Images used in this README
 tools/         Python helper scripts for asset/level maintenance
 ```
 
@@ -60,3 +111,9 @@ Output is written to `x64/<Configuration>/`.
 - `editorGuide.pdf`: editor user guide
 - `MonkeyStackers_ReadMe.txt`: detailed feature list and demo states
 - `projectGuide.txt`: quick build notes
+
+<p align="center">
+  <img src="docs/images/victory.jpg" width="100%" alt="You Win! Bro holding up his report next to the defeated monkeys">
+</p>
+
+<p align="center"><em>No monkeys were harmed in the making of this!</em></p>
