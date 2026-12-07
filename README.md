@@ -1,7 +1,7 @@
 # Monkey Engine
 
 <p align="center">
-  <img src="docs/images/title.jpg" width="100%" alt="Monkey Stole My GPA title screen">
+  <img src="docs/images/banner.jpg" width="100%" alt="Monkey Stole My GPA: Bro holds up his report next to a pile of defeated monkeys">
 </p>
 
 A custom 2D C++ game engine and editor built by **Team Monkey Stackers** for the game **Monkey Stole My GPA**.
@@ -123,7 +123,7 @@ Output is written to `x64/<Configuration>/`.
 - `projectGuide.txt`: quick build notes
 
 <p align="center">
-  <img src="docs/images/victory.jpg" width="100%" alt="You Win! Bro holding up his report next to the defeated monkeys">
+  <img src="docs/images/closing-monkeys.jpg" width="450" alt="The defeated monkeys in a sad pile">
 </p>
 
 <p align="center"><em>No monkeys were harmed in the making of this!</em></p>
