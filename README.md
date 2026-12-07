@@ -6,6 +6,8 @@
 
 A custom 2D C++ game engine and editor built by **Team Monkey Stackers** for the game **Monkey Stole My GPA**.
 
+## Game Trailer
+
 https://github.com/user-attachments/assets/e1647cb5-6a2a-466e-8c71-75f9a677c2d4
 
 ## The Game
