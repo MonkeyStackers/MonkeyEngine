@@ -159,6 +159,12 @@ Output is written to `x64/<Configuration>/`.
 | Edison Ong Zi Ming | Tools Programmer |
 | Edris Foo Qiwen | Designer |
 
+## Copyright
+
+Copyright © 2025 DigiPen Institute of Technology Singapore. All rights reserved.
+
+Third-party libraries in `Dependencies/` belong to their respective owners and are covered by their own licenses.
+
 ---
 
 <p align="center">
