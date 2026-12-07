@@ -142,6 +142,8 @@ To build the standalone game from the command line:
 
 Output is written to `x64/<Configuration>/`.
 
+**Firebase (optional):** the engine and game run without it. To turn on the cloud features, copy [`firebase_settings.example.json`](Engine/Assets/settings/firebase_settings.example.json) to `firebase_settings.json` in the same folder and fill in your own Firebase project details. Git ignores that file, so your credentials stay out of the repo.
+
 ## Keybinds
 
 | Key | Action |
@@ -162,9 +164,9 @@ Output is written to `x64/<Configuration>/`.
 
 ## Documentation
 
-- `editorGuide.pdf`: editor user guide
-- `MonkeyStackers_ReadMe.txt`: detailed feature list and demo states
-- `projectGuide.txt`: quick build notes
+- [editorGuide.pdf](editorGuide.pdf): editor user guide
+- [MonkeyStackers_ReadMe.txt](MonkeyStackers_ReadMe.txt): detailed feature list and demo states
+- [projectGuide.txt](projectGuide.txt): quick build notes
 
 ## Team Monkey Stackers
 
