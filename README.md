@@ -13,10 +13,20 @@ A custom 2D C++ game engine and editor built by **Team Monkey Stackers** for the
 You play as Bro, an ordinary university student racing to submit his final report and graduate. Then CatMonkey steals it. Chase the report through the subway, punch your way past the monkeys, and get your GPA back.
 
 <p align="center">
+  <img src="docs/images/story-strip.jpg" width="100%" alt="CatMonkey takes Bro's report. Bro: Where's my report! CatMonkey: Meow meow meow!!! :P">
+</p>
+
+<p align="center">
   <img src="docs/images/combat.gif" width="640" alt="Bro uppercutting, punching and smashing monkeys in the subway">
 </p>
 
-**Controls:** `A`/`D` move, `Space` jump, `Shift` dash, `J` punch, `K` uppercut, `L` smash
+### Moves
+
+Move with `A`/`D` and jump with `Space`.
+
+| `J` Combo | `K` Uppercut | `L` Smash | `Shift` Dash |
+| :---: | :---: | :---: | :---: |
+| ![Three-hit punch combo](docs/images/moves/combo.gif) | ![Uppercut](docs/images/moves/uppercut.gif) | ![Smash](docs/images/moves/smash.gif) | ![Dash](docs/images/moves/dash.gif) |
 
 ### Meet the Cast
 
@@ -37,15 +47,31 @@ You play as Bro, an ordinary university student racing to submit his final repor
   </tr>
 </table>
 
+### Upgrades
+
+Defeat monkeys to fill the meter, then pick a card to power up your moves.
+
+<p align="center">
+  <img src="docs/images/cards/basic.gif" width="214" alt="Epic card: basic attack damage +1">
+  <img src="docs/images/cards/uppercut.gif" width="214" alt="Rare card: uppercut damage +1">
+  <img src="docs/images/cards/smash.gif" width="214" alt="Rare card: smash damage +1">
+</p>
+
 ### Screenshots
 
 | | |
 | --- | --- |
-| ![Main menu](docs/images/main-menu.jpg) | ![Choosing an upgrade card](docs/images/upgrades.jpg) |
+| ![Main menu](docs/images/main-menu.jpg) | ![Meeting Old Man Jorkin in the subway](docs/images/subway.jpg) |
 | ![CatMonkey controlling the train](docs/images/catmonkey-boss.jpg) | ![Fighting on the train above the city](docs/images/train-skyline.jpg) |
 
 <p align="center">
   <img src="docs/images/train-arena.gif" width="640" alt="Fighting waves of monkeys in the train arena">
+</p>
+
+### From Sketch to Sprite
+
+<p align="center">
+  <img src="docs/images/bro-evolution.png" width="100%" alt="Four versions of Bro, from the first sketch to the final sprite">
 </p>
 
 ## Engine Features
