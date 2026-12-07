@@ -146,6 +146,21 @@ Output is written to `x64/<Configuration>/`.
 - `MonkeyStackers_ReadMe.txt`: detailed feature list and demo states
 - `projectGuide.txt`: quick build notes
 
+## Team Monkey Stackers
+
+| Name | Role |
+| --- | --- |
+| Chew Shee Yang | Product Manager, Graphics Programmer |
+| Cheng Ming Xian | Technical Lead, Engine Programmer |
+| Darren Chan Junxiang | Art Lead |
+| Lucas Chua How Wee | Design Lead |
+| Ryan Ang An Kiat | Resources Programmer |
+| How Hong Chin Ryan | Architecture Programmer |
+| Edison Ong Zi Ming | Tools Programmer |
+| Edris Foo Qiwen | Designer |
+
+---
+
 <p align="center">
   <img src="docs/images/closing-monkeys.jpg" width="450" alt="The defeated monkeys in a sad pile">
 </p>
