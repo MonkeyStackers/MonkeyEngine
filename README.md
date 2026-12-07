@@ -74,13 +74,29 @@ Defeat monkeys to fill the meter, then pick a card to power up your moves.
 
 ## Engine Features
 
+**Core**
+
 - Entity Component System (ECS) with layers and component reflection
-- Batched OpenGL renderer with sprite sheet animation, custom shaders, and font rendering (FreeType)
-- Physics and collision with quad tree spatial partitioning
-- Audio via FMOD / FMOD Studio
+- C++ hot reload: rebuilds and reloads the game logic DLL while the engine is running
 - Lua scripting (Sol2)
+- Physics and collision with quad tree spatial partitioning
+- Keyboard, mouse, and gamepad input
 - JSON serialization for levels, prefabs, tilemaps, and settings (RapidJSON)
-- ImGui editor: entity editor, prefab editor, tilemap editor, level manager, resource manager, performance viewer
+- Firebase Realtime Database client with Google sign-in and live updates
+
+**Graphics and audio**
+
+- Batched OpenGL renderer with sprite sheet animation, custom shaders, and font rendering (FreeType)
+- Post-processing: bloom, LUT color grading, tone mapping, vignette, chromatic aberration, film grain, and CRT emulation
+- Video playback for cutscenes (pl_mpeg)
+- Audio via FMOD / FMOD Studio
+
+**Editor (ImGui)**
+
+- Entity, prefab, and tilemap editors with undo/redo
+- Animator timeline and frame animation editor
+- Polygon collider editor and per-tile colliders
+- Level manager, resource explorer, performance viewer, and build size analyzer
 
 <p align="center">
   <img src="docs/images/editor.png" width="100%" alt="Monkey Engine editor with the main menu's Play button selected"><br>
@@ -133,12 +149,16 @@ Output is written to `x64/<Configuration>/`.
 | F1 | Toggle ImGui windows |
 | F2 | Toggle viewport mode |
 | F3 | Toggle debug visualization |
+| F4 | Rebuild and hot reload game logic (editor builds) |
+| F9 | Toggle post-processing |
 | F10 | Toggle FPS overlay |
 | F11 | Toggle fullscreen |
 | P | Pause / play |
 | ] | Step one frame while paused |
 | Middle mouse drag | Free camera |
 | Scroll | Zoom |
+| Ctrl+Z / Ctrl+Y | Undo / redo |
+| Ctrl+S | Save |
 
 ## Documentation
 
